@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MusicVibe | Sua jornada musical</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-light">
+  <header class="navbar navbar-dark bg-black border-bottom border-secondary sticky-top">
+    <div class="container-fluid">
+      <button class="navbar-brand btn btn-link text-decoration-none fw-bold fs-4" type="button"
+        data-bs-toggle="tab" data-bs-target="#inicio" aria-controls="inicio">♫ MusicVibe</button>
+      <div class="d-flex align-items-center gap-3">
+        <span aria-label="Notificações"></span>
+        <span class="rounded-circle bg-secondary px-2 py-1" aria-label="Perfil"></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container-fluid py-3">
+    <div class="row g-3">
+      <aside class="col-12 col-lg-3 col-xl-2">
+        <div class="bg-black border border-secondary rounded p-2">
+          <p class="text-secondary small fw-bold px-2 pt-2 mb-2">MENU PRINCIPAL</p>
+          <nav class="nav nav-pills flex-column gap-1" id="menu-telas" role="tablist" aria-orientation="vertical">
+            <button class="nav-link active text-start" id="menu-inicio" data-bs-toggle="tab" data-bs-target="#inicio" type="button" role="tab" aria-controls="inicio" aria-selected="true">⌂ Início</button>
+            <button class="nav-link text-start text-light" id="menu-sobre" data-bs-toggle="tab" data-bs-target="#sobre" type="button" role="tab" aria-controls="sobre">ⓘ Sobre</button>
+            <button class="nav-link text-start text-light" id="menu-cadastro" data-bs-toggle="tab" data-bs-target="#cadastro" type="button" role="tab" aria-controls="cadastro">✚ Cadastro</button>
+            <button class="nav-link text-start text-light" id="menu-login" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab" aria-controls="login">↪ Login</button>
+            <button class="nav-link text-start text-light" id="menu-calendario" data-bs-toggle="tab" data-bs-target="#calendario" type="button" role="tab" aria-controls="calendario">▦ Calendário</button>
+            <button class="nav-link text-start text-light" id="menu-redes" data-bs-toggle="tab" data-bs-target="#redes" type="button" role="tab" aria-controls="redes">◎ Redes sociais</button>
+            <button class="nav-link text-start text-light" id="menu-perfil" data-bs-toggle="tab" data-bs-target="#perfil" type="button" role="tab" aria-controls="perfil">♙ Perfil</button>
+            <button class="nav-link text-start text-light" id="menu-sessao" data-bs-toggle="tab" data-bs-target="#sessao" type="button" role="tab" aria-controls="sessao">♫ Sessão de estudo</button>
+            <button class="nav-link text-start text-light" id="menu-notificacoes" data-bs-toggle="tab" data-bs-target="#notificacoes" type="button" role="tab" aria-controls="notificacoes">♧ Notificações</button>
+            <button class="nav-link text-start text-light" id="menu-historico" data-bs-toggle="tab" data-bs-target="#historico" type="button" role="tab" aria-controls="historico">◷ Histórico</button>
+            <button class="nav-link text-start text-light" id="menu-novo-projeto" data-bs-toggle="tab" data-bs-target="#novo-projeto" type="button" role="tab" aria-controls="novo-projeto">▣ Novo projeto</button>
+            <button class="nav-link text-start text-light" id="menu-nova-atividade" data-bs-toggle="tab" data-bs-target="#nova-atividade" type="button" role="tab" aria-controls="nova-atividade">＋ Nova atividade</button>
+            <button class="nav-link text-start text-light" id="menu-projetos" data-bs-toggle="tab" data-bs-target="#projetos" type="button" role="tab" aria-controls="projetos">▤ Projetos</button>
+            <button class="nav-link text-start text-light" id="menu-detalhes" data-bs-toggle="tab" data-bs-target="#detalhes" type="button" role="tab" aria-controls="detalhes">☷ Detalhes da atividade</button>
+            <button class="nav-link text-start text-light" id="menu-comunidade" data-bs-toggle="tab" data-bs-target="#comunidade" type="button" role="tab" aria-controls="comunidade">♧ Comunidade</button>
+            <button class="nav-link text-start text-light" id="menu-configuracoes" data-bs-toggle="tab" data-bs-target="#configuracoes" type="button" role="tab" aria-controls="configuracoes">⚙ Configurações</button>
+            <button class="nav-link text-start text-light" id="menu-painel" data-bs-toggle="tab" data-bs-target="#painel" type="button" role="tab" aria-controls="painel">▦ Painel principal</button>
+          </nav>
+        </div>
+      </aside>
+
+      <main class="col-12 col-lg-9 col-xl-10">
+        <!-- Cada tela fica dentro de uma aba Bootstrap. Só a aba ativa é exibida. -->
+        <div class="tab-content" id="conteudo-telas">
+
+          <section class="tab-pane fade show active" id="inicio" role="tabpanel" aria-labelledby="menu-inicio" tabindex="0">
+            <div class="card bg-black text-light border-secondary">
+              <div class="card-body text-center py-5">
+                <p class="text-info fw-semibold">SUA JORNADA MUSICAL COMEÇA AQUI</p>
+                <h1 class="display-5 fw-bold">Acompanhe sua jornada musical — tudo em um só lugar</h1>
+                <p class="lead my-4">Sua jornada tem ritmo. E aqui, você compõe o próximo acorde.</p>
+                <button class="btn btn-primary btn-lg" type="button" data-bs-toggle="tab" data-bs-target="#cadastro">Comece agora →</button>
+                <div class="row g-3 mt-5">
+                  <div class="col-md-4"><div class="card bg-dark text-light h-100"><div class="card-body"><div class="display-4"></div><h5>Crie metas</h5><p class="text-secondary">Organize seus objetivos musicais.</p></div></div></div>
+                  <div class="col-md-4"><div class="card bg-dark text-light h-100"><div class="card-body"><div class="display-4"></div><h5>Acompanhe seu desenvolvimento</h5><p class="text-secondary">Registre cada evolução.</p></div></div></div>
+                  <div class="col-md-4"><div class="card bg-dark text-light h-100"><div class="card-body"><div class="display-4"></div><h5>Crie projetos</h5><p class="text-secondary">Planeje sua rotina de estudos.</p></div></div></div>
+                </div>
+                <div class="display-2 my-4"></div>
+                <h2>O que está esperando para começar?</h2>
+                <button class="btn btn-primary mt-3" type="button" data-bs-toggle="tab" data-bs-target="#cadastro">Cadastre-se</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="tab-pane fade" id="sobre" role="tabpanel" aria-labelledby="menu-sobre" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2 class="text-center">Quem somos nós?</h2><p class="text-secondary text-center">Conheça um pouco sobre nossa plataforma.</p>
+              <div class="row align-items-center g-4 my-3">
+                <div class="col-md-6"><div class="display-1 text-center"></div><p>Somos uma plataforma criada para ajudar estudantes de música a organizar sua rotina, acompanhar seu progresso e manter a motivação durante o aprendizado.</p></div>
+                <div class="col-md-6"><div class="display-1 text-center"></div><p>Reunimos em um só lugar ferramentas para planejar estudos, registrar sessões, criar projetos e compartilhar conquistas com outros músicos.</p></div>
+              </div>
+              <h3 class="text-center">Nosso objetivo</h3><p class="text-secondary text-center">Tornar a jornada musical mais organizada, inspiradora e acessível, respeitando o ritmo e os objetivos de cada estudante.</p>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="cadastro" role="tabpanel" aria-labelledby="menu-cadastro" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4"><div class="col-lg-7 mx-auto">
+              <h2 class="text-center">Crie sua conta e comece sua jornada musical </h2><p class="text-secondary text-center">Preencha seus dados para começar.</p>
+              <form>
+                <div class="mb-3"><label class="form-label">Nome completo</label><input class="form-control" type="text" placeholder="Seu nome"></div>
+                <div class="mb-3"><label class="form-label">E-mail</label><input class="form-control" type="email" placeholder="seuemail@email.com"></div>
+                <div class="mb-3"><label class="form-label">Senha</label><input class="form-control" type="password" placeholder="Crie uma senha"></div>
+                <div class="mb-3"><label class="form-label">Confirmar senha</label><input class="form-control" type="password" placeholder="Digite novamente"></div>
+                <div class="mb-3"><label class="form-label">Data de nascimento</label><input class="form-control" type="date"></div>
+                <div class="mb-3"><label class="form-label">Gênero</label><select class="form-select"><option>Selecione</option><option>Masculino</option><option>Feminino</option><option>Outro</option><option>Prefiro não informar</option></select></div>
+                <div class="mb-3"><label class="form-label">Instrumento principal</label><input class="form-control" placeholder="Ex.: Violão, piano..."></div>
+                <div class="mb-3"><label class="form-label">Nível</label><select class="form-select"><option>Iniciante</option><option>Intermediário</option><option>Avançado</option></select></div>
+                <button class="btn btn-primary w-100" type="button">Cadastrar-se</button>
+                <button class="btn btn-outline-light w-100 mt-2" type="button"> Entrar com Google</button>
+              </form>
+            </div></div></div>
+          </section>
+
+          <section class="tab-pane fade" id="login" role="tabpanel" aria-labelledby="menu-login" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4"><div class="col-lg-6 mx-auto">
+              <div class="display-1 text-center"></div><h2 class="text-center">Bem-vindo de volta à sua jornada musical!</h2>
+              <form><div class="mb-3"><label class="form-label">E-mail</label><input class="form-control" type="email" placeholder="Digite seu e-mail"></div>
+                <div class="mb-3"><label class="form-label">Senha</label><input class="form-control" type="password" placeholder="Digite sua senha"></div>
+                <div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="manter"><label class="form-check-label" for="manter">Manter conectado</label></div>
+                <button class="btn btn-primary w-100" type="button">Entrar</button><button class="btn btn-outline-light w-100 mt-2" type="button"> Entrar com Google</button>
+              </form>
+              <p class="text-center text-secondary mt-3">Ainda não tem uma conta? <button class="btn btn-link p-0" type="button" data-bs-toggle="tab" data-bs-target="#cadastro">Crie uma gratuitamente</button></p>
+            </div></div></div>
+          </section>
+
+          <section class="tab-pane fade" id="calendario" role="tabpanel" aria-labelledby="menu-calendario" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2>▦ Meu Calendário</h2><p class="text-secondary">Acompanhe seus estudos, metas e sessões.</p>
+              <div class="btn-group my-3"><button class="btn btn-primary" type="button">Mês</button><button class="btn btn-outline-light" type="button">Semana</button><button class="btn btn-outline-light" type="button">Dia</button></div>
+              <div class="d-flex justify-content-between align-items-center"><button class="btn btn-outline-light" type="button">‹</button><h4>Junho 2026</h4><button class="btn btn-outline-light" type="button">Hoje</button><button class="btn btn-outline-light" type="button">›</button></div>
+              <div class="row row-cols-7 g-1 text-center my-3">
+                <div class="col text-secondary">Dom</div><div class="col text-secondary">Seg</div><div class="col text-secondary">Ter</div><div class="col text-secondary">Qua</div><div class="col text-secondary">Qui</div><div class="col text-secondary">Sex</div><div class="col text-secondary">Sáb</div>
+                <div class="col"><div class="p-2 bg-dark rounded">31</div></div><div class="col"><div class="p-2 bg-dark rounded">1</div></div><div class="col"><div class="p-2 bg-dark rounded">2</div></div><div class="col"><div class="p-2 bg-dark rounded">3</div></div><div class="col"><div class="p-2 bg-dark rounded">4</div></div><div class="col"><div class="p-2 bg-dark rounded">5</div></div><div class="col"><div class="p-2 bg-dark rounded">6</div></div>
+                <div class="col"><div class="p-2 bg-dark rounded">7</div></div><div class="col"><div class="p-2 bg-dark rounded">8</div></div><div class="col"><div class="p-2 bg-dark rounded">9</div></div><div class="col"><div class="p-2 bg-dark rounded">10</div></div><div class="col"><div class="p-2 bg-dark rounded">11</div></div><div class="col"><div class="p-2 bg-dark rounded">12</div></div><div class="col"><div class="p-2 bg-dark rounded">13</div></div>
+                <div class="col"><div class="p-2 bg-dark rounded">14</div></div><div class="col"><div class="p-2 bg-dark rounded">15</div></div><div class="col"><div class="p-2 bg-dark rounded">16</div></div><div class="col"><div class="p-2 bg-dark rounded">17</div></div><div class="col"><div class="p-2 bg-dark rounded">18</div></div><div class="col"><div class="p-2 bg-dark rounded">19</div></div><div class="col"><div class="p-2 bg-dark rounded">20</div></div>
+                <div class="col"><div class="p-2 bg-dark rounded">21</div></div><div class="col"><div class="p-2 bg-dark rounded">22</div></div><div class="col"><div class="p-2 bg-primary rounded">23</div></div><div class="col"><div class="p-2 bg-dark rounded">24</div></div><div class="col"><div class="p-2 bg-dark rounded">25</div></div><div class="col"><div class="p-2 bg-dark rounded">26</div></div><div class="col"><div class="p-2 bg-dark rounded">27</div></div>
+                <div class="col"><div class="p-2 bg-dark rounded">28</div></div><div class="col"><div class="p-2 bg-dark rounded">29</div></div><div class="col"><div class="p-2 bg-dark rounded">30</div></div><div class="col"><div class="p-2 bg-dark rounded">1</div></div><div class="col"><div class="p-2 bg-dark rounded">2</div></div><div class="col"><div class="p-2 bg-dark rounded">3</div></div><div class="col"><div class="p-2 bg-dark rounded">4</div></div>
+              </div>
+              <h5>Atividades do dia • 23 de Junho</h5>
+              <div class="list-group mb-3"><div class="list-group-item bg-dark text-light"> Prática de Escalas <span class="float-end">09:00</span><div class="text-secondary small">Técnica • 30 min</div></div><div class="list-group-item bg-dark text-light">🎵 Sessão de Estudo <span class="float-end">14:30</span><div class="text-secondary small">Sonata ao Luar • 45 min</div></div><div class="list-group-item bg-dark text-light">⚑ Meta: Leitura à primeira vista <span class="float-end">18:00</span><div class="text-secondary small">Meta diária</div></div></div>
+              <button class="btn btn-primary w-100" type="button" data-bs-toggle="tab" data-bs-target="#nova-atividade">＋ Nova Atividade</button>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="redes" role="tabpanel" aria-labelledby="menu-redes" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body text-center p-5 col-lg-6 mx-auto">
+              <div class="display-1"></div><h2>Vamos nos conectar?</h2><p class="text-secondary">Siga nossas redes sociais!</p>
+              <a class="btn btn-primary w-100 my-2" href="https://www.instagram.com/" target="_blank" rel="noopener">◎ Instagram</a>
+              <a class="btn btn-danger w-100 my-2" href="https://www.youtube.com/" target="_blank" rel="noopener">▶ YouTube</a>
+              <a class="btn btn-success w-100 my-2" href="https://www.whatsapp.com/" target="_blank" rel="noopener">◉ WhatsApp</a>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="perfil" role="tabpanel" aria-labelledby="menu-perfil" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2>Meu perfil</h2><div class="text-center my-4"><div class="display-1"></div><h4>Nome do estudante</h4><p class="text-secondary">Estudante de música</p></div>
+              <div class="row g-3"><div class="col-md-6"><label class="form-label">Nome completo</label><input class="form-control" placeholder="Seu nome"></div><div class="col-md-6"><label class="form-label">E-mail</label><input class="form-control" type="email" placeholder="seuemail@email.com"></div><div class="col-md-6"><label class="form-label">Instrumento</label><input class="form-control" placeholder="Seu instrumento"></div><div class="col-md-6"><label class="form-label">Nível musical</label><select class="form-select"><option>Iniciante</option><option>Intermediário</option><option>Avançado</option></select></div></div>
+              <button class="btn btn-primary mt-3" type="button">Salvar alterações</button>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="sessao" role="tabpanel" aria-labelledby="menu-sessao" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4 col-lg-8 mx-auto">
+              <h2>♫ Sessão de estudo</h2><p class="text-secondary">Registre uma sessão de prática musical.</p>
+              <div class="mb-3"><label class="form-label">Nome da sessão</label><input class="form-control" placeholder="Ex.: Prática de violão"></div>
+              <div class="mb-3"><label class="form-label">Projeto relacionado</label><select class="form-select"><option>Selecione um projeto</option><option>Estudos de violão</option><option>Teoria musical</option></select></div>
+              <div class="row"><div class="col-md-6 mb-3"><label class="form-label">Data</label><input class="form-control" type="date"></div><div class="col-md-6 mb-3"><label class="form-label">Duração (minutos)</label><input class="form-control" type="number" min="1" placeholder="30"></div></div>
+              <div class="mb-3"><label class="form-label">O que você praticou?</label><textarea class="form-control" rows="4" placeholder="Descreva sua sessão..."></textarea></div>
+              <button class="btn btn-primary" type="button">Salvar sessão</button>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="notificacoes" role="tabpanel" aria-labelledby="menu-notificacoes" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2>♧ Notificações</h2><p class="text-secondary">Acompanhe seus lembretes e atualizações.</p>
+              <div class="list-group"><div class="list-group-item bg-dark text-light"><strong> Hora de estudar!</strong><div class="text-secondary small">Você tem uma sessão de estudo programada para hoje.</div></div><div class="list-group-item bg-dark text-light"><strong>🎯 Meta semanal</strong><div class="text-secondary small">Continue praticando para alcançar sua meta.</div></div><div class="list-group-item bg-dark text-light"><strong>💜 Bem-vindo ao MusicVibe</strong><div class="text-secondary small">Organize seus projetos e acompanhe sua evolução.</div></div></div>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="historico" role="tabpanel" aria-labelledby="menu-historico" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2>◷ Histórico de estudos</h2><p class="text-secondary">Veja suas atividades recentes.</p>
+              <div class="table-responsive"><table class="table table-dark table-striped align-middle"><thead><tr><th>Data</th><th>Atividade</th><th>Duração</th><th>Status</th></tr></thead><tbody><tr><td>23/06/2026</td><td>Prática de escalas</td><td>30 min</td><td><span class="badge bg-success">Concluída</span></td></tr><tr><td>22/06/2026</td><td>Leitura musical</td><td>45 min</td><td><span class="badge bg-success">Concluída</span></td></tr><tr><td>20/06/2026</td><td>Estudo de acordes</td><td>25 min</td><td><span class="badge bg-secondary">Registrada</span></td></tr></tbody></table></div>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="novo-projeto" role="tabpanel" aria-labelledby="menu-novo-projeto" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4 col-lg-8 mx-auto">
+              <h2>▣ Criar novo projeto</h2><p class="text-secondary">Organize um novo objetivo musical.</p>
+              <div class="mb-3"><label class="form-label">Nome do projeto</label><input class="form-control" placeholder="Ex.: Aprender violão"></div>
+              <div class="mb-3"><label class="form-label">Descrição</label><textarea class="form-control" rows="4" placeholder="Descreva seu objetivo..."></textarea></div>
+              <div class="row"><div class="col-md-6 mb-3"><label class="form-label">Data de início</label><input class="form-control" type="date"></div><div class="col-md-6 mb-3"><label class="form-label">Prazo</label><input class="form-control" type="date"></div></div>
+              <div class="mb-3"><label class="form-label">Categoria</label><select class="form-select"><option>Instrumento</option><option>Teoria musical</option><option>Canto</option><option>Composição</option></select></div>
+              <button class="btn btn-primary" type="button">Criar projeto</button>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="nova-atividade" role="tabpanel" aria-labelledby="menu-nova-atividade" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4 col-lg-8 mx-auto">
+              <h2>＋ Nova atividade</h2><p class="text-secondary">Adicione uma atividade à sua rotina musical.</p>
+              <div class="mb-3"><label class="form-label">Nome da atividade</label><input class="form-control" placeholder="Ex.: Treinar escalas"></div>
+              <div class="mb-3"><label class="form-label">Projeto</label><select class="form-select"><option>Selecione</option><option>Estudos de violão</option><option>Teoria musical</option></select></div>
+              <div class="row"><div class="col-md-6 mb-3"><label class="form-label">Data</label><input class="form-control" type="date"></div><div class="col-md-6 mb-3"><label class="form-label">Horário</label><input class="form-control" type="time"></div></div>
+              <div class="mb-3"><label class="form-label">Descrição</label><textarea class="form-control" rows="3" placeholder="Detalhes da atividade"></textarea></div>
+              <button class="btn btn-primary" type="button">Salvar atividade</button>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="projetos" role="tabpanel" aria-labelledby="menu-projetos" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <div class="d-flex justify-content-between align-items-center flex-wrap gap-2"><div><h2> Meus projetos</h2><p class="text-secondary">Organize e acompanhe seus objetivos musicais.</p></div><button class="btn btn-primary" type="button" data-bs-toggle="tab" data-bs-target="#novo-projeto">＋ Novo projeto</button></div>
+              <div class="row g-3"><div class="col-md-6"><div class="card bg-dark text-light h-100"><div class="card-body"><span class="badge bg-primary mb-2">Em andamento</span><h5>Estudos de violão</h5><p class="text-secondary">Praticar acordes, escalas e músicas.</p><div class="progress mb-2"><div class="progress-bar w-50">65%</div></div><button class="btn btn-outline-light btn-sm" type="button" data-bs-toggle="tab" data-bs-target="#detalhes">Ver detalhes</button></div></div></div>
+                <div class="col-md-6"><div class="card bg-dark text-light h-100"><div class="card-body"><span class="badge bg-success mb-2">Concluído</span><h5>Fundamentos musicais</h5><p class="text-secondary">Aprender conceitos básicos de teoria musical.</p><div class="progress mb-2"><div class="progress-bar bg-success w-100">100%</div></div><button class="btn btn-outline-light btn-sm" type="button" data-bs-toggle="tab" data-bs-target="#detalhes">Ver detalhes</button></div></div></div>
+              </div>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="detalhes" role="tabpanel" aria-labelledby="menu-detalhes" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2>☷ Detalhes da atividade</h2><p class="text-secondary">Informações sobre sua atividade selecionada.</p>
+              <div class="card bg-dark border-secondary"><div class="card-body"><span class="badge bg-primary">Em andamento</span><h4 class="mt-2">Prática de escalas</h4><p>Treinar escalas maiores e menores para desenvolver técnica e agilidade.</p><div class="row"><div class="col-md-4"><span class="text-secondary">Projeto</span><p>Estudos de violão</p></div><div class="col-md-4"><span class="text-secondary">Data</span><p>23/06/2026</p></div><div class="col-md-4"><span class="text-secondary">Duração</span><p>30 minutos</p></div></div><label class="form-label">Observações</label><textarea class="form-control" rows="3" placeholder="Adicione suas observações..."></textarea></div></div>
+              <button class="btn btn-primary mt-3" type="button">Marcar como concluída</button>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="comunidade" role="tabpanel" aria-labelledby="menu-comunidade" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2>♧ Comunidade musical</h2><p class="text-secondary">Compartilhe experiências e aprenda com outros estudantes.</p>
+              <div class="card bg-dark border-secondary mb-3"><div class="card-body"><h5> Dica de estudo</h5><p>Separe alguns minutos para aquecer antes de começar a praticar.</p><span class="text-secondary small">Publicado pela comunidade</span></div></div>
+              <div class="card bg-dark border-secondary mb-3"><div class="card-body"><h5> Desafio da semana</h5><p>Aprenda uma música nova e registre sua evolução.</p><span class="text-secondary small">Publicado pela comunidade</span></div></div>
+              <div class="mb-3"><label class="form-label">Compartilhe uma conquista</label><textarea class="form-control" rows="3" placeholder="Escreva sua publicação..."></textarea></div><button class="btn btn-primary" type="button">Publicar</button>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="configuracoes" role="tabpanel" aria-labelledby="menu-configuracoes" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2>⚙ Configurações</h2><p class="text-secondary">Personalize sua experiência no MusicVibe.</p>
+              <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" id="avisos" checked><label class="form-check-label" for="avisos">Receber notificações</label></div>
+              <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" id="lembretes" checked><label class="form-check-label" for="lembretes">Receber lembretes de estudo</label></div>
+              <div class="mb-3"><label class="form-label">Idioma</label><select class="form-select"><option>Português (Brasil)</option><option>English</option><option>Español</option></select></div>
+              <div class="mb-3"><label class="form-label">Tema</label><select class="form-select"><option>Escuro</option><option>Claro</option></select></div>
+              <button class="btn btn-primary" type="button">Salvar configurações</button>
+            </div></div>
+          </section>
+
+          <section class="tab-pane fade" id="painel" role="tabpanel" aria-labelledby="menu-painel" tabindex="0">
+            <div class="card bg-black text-light border-secondary"><div class="card-body p-4">
+              <h2>▦ Painel principal</h2><p class="text-secondary">Resumo da sua jornada musical.</p>
+              <div class="row g-3 mb-4"><div class="col-sm-6 col-xl-3"><div class="card bg-dark text-light"><div class="card-body"><p class="text-secondary mb-1">Projetos</p><h2>03</h2></div></div></div><div class="col-sm-6 col-xl-3"><div class="card bg-dark text-light"><div class="card-body"><p class="text-secondary mb-1">Atividades</p><h2>12</h2></div></div></div><div class="col-sm-6 col-xl-3"><div class="card bg-dark text-light"><div class="card-body"><p class="text-secondary mb-1">Horas estudadas</p><h2>08h</h2></div></div></div><div class="col-sm-6 col-xl-3"><div class="card bg-dark text-light"><div class="card-body"><p class="text-secondary mb-1">Metas concluídas</p><h2>05</h2></div></div></div></div>
+              <h4>Próximas atividades</h4><div class="list-group"><div class="list-group-item bg-dark text-light"> Prática de escalas <span class="float-end">Hoje • 09:00</span></div><div class="list-group-item bg-dark text-light">Estudo de teoria musical <span class="float-end">Amanhã • 14:00</span></div></div>
+              <button class="btn btn-primary mt-3" type="button" data-bs-toggle="tab" data-bs-target="#projetos">Ver meus projetos</button>
+            </div></div>
+          </section>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- JavaScript oficial do Bootstrap: necessário apenas para o funcionamento das abas. -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
